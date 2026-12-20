@@ -73,19 +73,12 @@ select {
   background: #ffffff;
 }
 
-fieldset:first-of-type {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-fieldset:first-of-type legend {
-  width: 100%;
-}
-
-fieldset:first-of-type input {
-  flex: 1;
-  min-width: 180px;
+#name-label,
+#email-label,
+#number-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
 }
 
 textarea {
@@ -102,7 +95,7 @@ select:focus {
 }
 
 /* radio buttons and checkboxes */
-label {
+fieldset label {
   display: inline-flex;
   align-items: center;
   gap: 8px;
